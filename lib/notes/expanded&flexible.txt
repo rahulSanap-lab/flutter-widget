@@ -1,0 +1,81 @@
+lutter Notes: Expanded & Flexible (Beginner)
+Expanded
+
+✅ Used inside Row, Column, or Flex
+
+✅ Takes all remaining free space
+
+Example
+Dart
+Row(
+children: [
+Icon(Icons.person),
+ 
+Expanded(
+child: TextField(),
+),
+],
+)
+
+Output:
+
+[Icon] [TextField................]
+
+
+The TextField takes all leftover space.
+
+Remember
+
+👉 Expanded = Fill all available space
+
+Flexible
+
+✅ Used inside Row, Column, or Flex
+
+✅ Takes available space only if needed
+
+Example
+Dart
+Row(
+children: [
+Flexible(
+child: Text(
+"Very long text here...",
+),
+),
+],
+)
+
+The text can use available space, but it is not forced to fill everything.
+
+Remember
+
+👉 Flexible = Use space if needed
+
+Difference
+Expanded
+Dart
+Expanded(
+child: Container(),
+)
+Fills all remaining space
+More strict
+Flexible
+Dart
+Flexible(
+child: Container(),
+)
+ 
+Can take less space
+More flexible
+Easy Trick to Remember
+
+Expanded = Expand completely
+
+Flexible = Flexible, use only what is needed
+
+Interview Answer (1 line)
+
+Expanded forces a widget to fill the remaining space, while Flexible allows a widget to use available space without forcing it to fill all of it. 🚀
+
+Provide your feedback on BizChat
