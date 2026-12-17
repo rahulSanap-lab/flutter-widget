@@ -13,6 +13,7 @@ import 'package:one/screens/listviewBuilder.dart';
 import 'package:one/screens/method.dart';
 import 'package:one/screens/responsive.dart';
 import 'package:one/screens/state.dart';
+import 'package:one/screens/tabbar.dart';
 import 'package:one/screens/test.dart';
 import 'package:one/screens/textFild.dart';
 
@@ -31,7 +32,7 @@ class _myappState extends State<myapp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home:Bottom_navigation()
+      home:Tabbar()
       
     );
   }
