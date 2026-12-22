@@ -9,6 +9,7 @@ class Bottom_navigation extends StatefulWidget {
 }
 
    var index = 0 ;
+   
 
 List<dynamic> number = ["index zero", "index one"];
 

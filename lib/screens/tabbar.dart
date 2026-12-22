@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:one/const/color.dart';
 
 class Tabbar extends StatelessWidget {
   const Tabbar({super.key});
@@ -13,7 +14,7 @@ class Tabbar extends StatelessWidget {
           leading: Icon(Icons.phone, color: Colors.white),
           title: Text(
             "Whats App",
-            style: TextStyle(color: Colors.white),
+            style: TextStyle(color: Colors.white,fontWeight: FontWeight.bold),
           ),
           backgroundColor: Colors.green,
           centerTitle: true,
@@ -24,7 +25,7 @@ class Tabbar extends StatelessWidget {
               },
               itemBuilder: (context) {
                 return [
-                  PopupMenuItem(value: "one", child: Text("Setting")),
+                  PopupMenuItem(value: "one", child: Row(children: [Text("Setting"), SizedBox(width: 10),Icon(Icons.settings,size: 20,)],)),
                   PopupMenuItem(value: "two", child: Text("Profile")),
                   PopupMenuItem(value: "three", child: Text("Account")),
                 ];
@@ -47,8 +48,8 @@ class Tabbar extends StatelessWidget {
         body: TabBarView(
           children: [
             Center(child: chat(),),
-            Center(child: Text("This is the Status screen")),
-            Center(child: Text("This is the Call screen")),
+            Center(child: status()),
+            Center(child: Call()),
           ],
         ),
       ),
@@ -63,4 +64,28 @@ Widget chat(){
       Text("This is the child screen")
     ],
   );
+}
+
+
+Widget status(){
+  return Column(
+    children: [
+      FlutterLogo(),
+   Text("this is the status page")
+    ]
+  );
+
+}
+
+
+Widget Call(){
+  return Center(
+    child: Column(
+      children: [
+        FlutterLogo(),
+     Text("this is the Call page",style: TextStyle(color:AppColor.col),)
+      ],
+    ),
+  );
+
 }
